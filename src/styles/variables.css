@@ -1,0 +1,78 @@
+:root {
+  /* Colores principales */
+  --color-primary: #0f5c3a;
+  --color-secondary: #f2e600;
+  --color-support: #eaf4ee;
+
+  /* Colores neutros */
+  --text-primary: #1a1a1a;
+  --text-secondary: #5d5050;
+  --bg-primary: #ffffff;
+  --bg-alternate: #f8f9fa;
+  --border-color: #e0e0e0;
+
+  /* Sombras */
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos base que usan las variables */
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-alternate);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+/* Aplicar colores de la paleta a componentes base */
+.app-surface {
+  background-color: var(--color-support);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.app-surface--alt {
+  background-color: var(--bg-primary);
+}
+
+/* Drawer específico */
+.drawer-surface {
+  background-color: var(--color-support) !important;
+  color: var(--bg-primary) !important;
+}
+
+.drawer-surface .v-list-item--active {
+  background-color: var(--color-support) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Tarjetas elevadas */
+.elevated {
+  box-shadow: 0 2px 12px var(--shadow-medium);
+}
+
+/* Utilidades */
+.text-primary-color {
+  color: var(--color-primary) !important;
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary) !important;
+  color: #000 !important;
+}
